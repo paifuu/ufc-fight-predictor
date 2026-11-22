@@ -1,76 +1,6 @@
 {
   "upcoming": [
     {
-      "event": "UFC Fight Night: Procházka vs. Stirling",
-      "date": "November 21, 2026",
-      "venue": "ABHA Arena, Doha",
-      "fights": [
-        {
-          "f1": "Amir Albazi",
-          "f2": "Alessandro Costa",
-          "weightClass": "",
-          "isMain": false,
-          "context": "Upcoming UFC fight: Amir Albazi vs Alessandro Costa."
-        },
-        {
-          "f1": "Kyoji Horiguchi",
-          "f2": "Asu Almabayev",
-          "weightClass": "",
-          "isMain": false,
-          "context": "Upcoming UFC fight: Kyoji Horiguchi vs Asu Almabayev."
-        },
-        {
-          "f1": "Aleksandre Topuria",
-          "f2": "Santiago Luna",
-          "weightClass": "",
-          "isMain": false,
-          "context": "Upcoming UFC fight: Aleksandre Topuria vs Santiago Luna."
-        },
-        {
-          "f1": "Jake Matthews",
-          "f2": "Tahir Abdullayev",
-          "weightClass": "",
-          "isMain": false,
-          "context": "Upcoming UFC fight: Jake Matthews vs Tahir Abdullayev."
-        },
-        {
-          "f1": "Shamil Gaziev",
-          "f2": "Tallison Teixeira",
-          "weightClass": "",
-          "isMain": false,
-          "context": "Upcoming UFC fight: Shamil Gaziev vs Tallison Teixeira."
-        },
-        {
-          "f1": "Jared Cannonier",
-          "f2": "Ikram Aliskerov",
-          "weightClass": "",
-          "isMain": false,
-          "context": "Upcoming UFC fight: Jared Cannonier vs Ikram Aliskerov."
-        },
-        {
-          "f1": "Brian Ortega",
-          "f2": "Dan Hooker",
-          "weightClass": "",
-          "isMain": false,
-          "context": "Upcoming UFC fight: Brian Ortega vs Dan Hooker."
-        },
-        {
-          "f1": "Aljamain Sterling",
-          "f2": "Kevin Vallejos",
-          "weightClass": "",
-          "isMain": false,
-          "context": "Upcoming UFC fight: Aljamain Sterling vs Kevin Vallejos."
-        },
-        {
-          "f1": "Jiří Procházka",
-          "f2": "Navajo Stirling",
-          "weightClass": "",
-          "isMain": false,
-          "context": "Upcoming UFC fight: Jiří Procházka vs Navajo Stirling."
-        }
-      ]
-    },
-    {
       "event": "UFC Fight Night: Adesanya vs Magomedov",
       "date": "December 05, 2026",
       "venue": "ANB Arena, Riyadh",
@@ -326,6 +256,34 @@
           "weightClass": "",
           "isMain": false,
           "context": "Upcoming UFC fight: Joe Pyfer vs Bo Nickal."
+        }
+      ]
+    },
+    {
+      "event": "UFC 337",
+      "date": "February 20, 2027",
+      "venue": "Kia Center, Orlando",
+      "fights": [
+        {
+          "f1": "TBA",
+          "f2": "Opponent TBA",
+          "weightClass": "",
+          "isMain": false,
+          "context": "Upcoming UFC fight: TBA vs Opponent TBA."
+        },
+        {
+          "f1": "TBA",
+          "f2": "Opponent TBA",
+          "weightClass": "",
+          "isMain": false,
+          "context": "Upcoming UFC fight: TBA vs Opponent TBA."
+        },
+        {
+          "f1": "TBA",
+          "f2": "Opponent TBA",
+          "weightClass": "",
+          "isMain": false,
+          "context": "Upcoming UFC fight: TBA vs Opponent TBA."
         }
       ]
     }
@@ -1454,6 +1412,84 @@
           "weightClass": "",
           "isMain": false,
           "context": "Upcoming UFC fight: TBA vs Opponent TBA."
+        }
+      ]
+    },
+    {
+      "event": "UFC Fight Night: Procházka vs. Stirling",
+      "date": "November 21, 2026",
+      "venue": "ABHA Arena, Doha",
+      "fights": [
+        {
+          "f1": "Amir Albazi",
+          "f2": "Alessandro Costa",
+          "weightClass": "",
+          "isMain": false,
+          "context": "Upcoming UFC fight: Amir Albazi vs Alessandro Costa.",
+          "actualWinner": "Amir Albazi"
+        },
+        {
+          "f1": "Kyoji Horiguchi",
+          "f2": "Asu Almabayev",
+          "weightClass": "",
+          "isMain": false,
+          "context": "Upcoming UFC fight: Kyoji Horiguchi vs Asu Almabayev.",
+          "actualWinner": "Kyoji Horiguchi"
+        },
+        {
+          "f1": "Aleksandre Topuria",
+          "f2": "Santiago Luna",
+          "weightClass": "",
+          "isMain": false,
+          "context": "Upcoming UFC fight: Aleksandre Topuria vs Santiago Luna.",
+          "actualWinner": "Aleksandre Topuria"
+        },
+        {
+          "f1": "Jake Matthews",
+          "f2": "Tahir Abdullayev",
+          "weightClass": "",
+          "isMain": false,
+          "context": "Upcoming UFC fight: Jake Matthews vs Tahir Abdullayev.",
+          "actualWinner": "Jake Matthews"
+        },
+        {
+          "f1": "Shamil Gaziev",
+          "f2": "Tallison Teixeira",
+          "weightClass": "",
+          "isMain": false,
+          "context": "Upcoming UFC fight: Shamil Gaziev vs Tallison Teixeira.",
+          "actualWinner": "Shamil Gaziev"
+        },
+        {
+          "f1": "Jared Cannonier",
+          "f2": "Ikram Aliskerov",
+          "weightClass": "",
+          "isMain": false,
+          "context": "Upcoming UFC fight: Jared Cannonier vs Ikram Aliskerov.",
+          "actualWinner": "Jared Cannonier"
+        },
+        {
+          "f1": "Brian Ortega",
+          "f2": "Dan Hooker",
+          "weightClass": "",
+          "isMain": false,
+          "context": "Upcoming UFC fight: Brian Ortega vs Dan Hooker.",
+          "actualWinner": "Brian Ortega"
+        },
+        {
+          "f1": "Aljamain Sterling",
+          "f2": "Kevin Vallejos",
+          "weightClass": "",
+          "isMain": false,
+          "context": "Upcoming UFC fight: Aljamain Sterling vs Kevin Vallejos.",
+          "actualWinner": "Aljamain Sterling"
+        },
+        {
+          "f1": "Jiří Procházka",
+          "f2": "Navajo Stirling",
+          "weightClass": "",
+          "isMain": false,
+          "context": "Upcoming UFC fight: Jiří Procházka vs Navajo Stirling."
         }
       ]
     }
